@@ -32,6 +32,8 @@ header.mast{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)
 .mast h1{font-family:"Source Serif 4",serif;font-size:clamp(1.25rem,3.2vw,2rem);line-height:1.18;margin:0;color:var(--navy)}
 .mast .hindi{font-family:"Noto Sans Devanagari",sans-serif;font-weight:700;color:var(--saffron);font-size:clamp(.95rem,2.2vw,1.15rem);margin:3px 0 0}
 .mast .affil{color:var(--muted);font-size:.9rem;margin:4px 0 0}
+.motto{font-family:"Source Serif 4","Noto Sans Devanagari",serif;font-style:italic;font-weight:700;color:var(--green);font-size:1.02rem;margin:5px 0 0}
+footer .motto{color:#ffb066;margin:2px 0 10px}
 .mast .badges{margin-left:auto;display:flex;flex-direction:column;gap:7px;flex:0 0 auto}
 .badge{border:1.5px solid var(--navy);color:var(--navy);border-radius:8px;padding:6px 12px;font-weight:800;font-size:.8rem;text-align:center;letter-spacing:.02em}
 .badge.green{border-color:var(--green);color:var(--green)}
@@ -199,6 +201,7 @@ figure.photo figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
 <div>
 <h1>Jaswant Singh Rawat Uttarakhand Government Institute of Polytechnic, Beeronkhal</h1>
 <p class="hindi">जसवंत सिंह रावत उत्तराखंड राजकीय पॉलिटेक्निक संस्थान, बीरोंखाल</p>
+<p class="motto">Building Future Engineers</p>
 <p class="affil">Pauri Garhwal, Uttarakhand – 246276 · Affiliated to Uttarakhand Board of Technical Education (UBTER), Roorkee · Approved by AICTE, New Delhi</p>
 </div>
 <div class="badges"><span class="badge">AICTE APPROVED</span><span class="badge green">UBTER · ROORKEE</span></div>
@@ -221,7 +224,7 @@ figure.photo figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
 <div class="shade"></div>
 <div class="cap"><div class="wrap"><div class="inner">
 <p class="kicker">Diploma Engineering · Pauri Garhwal</p>
-<h2>Building engineers for the hills of Uttarakhand</h2>
+<h2>Building Future Engineers</h2>
 <p>Three-year diploma programmes in Civil Engineering and Computer Science Engineering, affiliated to UBTER Roorkee and approved by AICTE — in the heart of the Garhwal Himalayas.</p>
 <button class="btn" data-go="admission">Admission through JEEP</button>
 <button class="btn ghost" data-go="courses">Explore Courses</button>
@@ -610,6 +613,7 @@ figure.photo figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}
 <div class="cols">
 <div><h4>Jaswant Singh Rawat Uttarakhand Government Institute of Polytechnic, Beeronkhal</h4>
 <p style="font-family:'Noto Sans Devanagari',sans-serif">जसवंत सिंह रावत उत्तराखंड राजकीय पॉलिटेक्निक संस्थान, बीरोंखाल</p>
+<p class="motto">Building Future Engineers</p>
 <p>Beeronkhal, Pauri Garhwal, Uttarakhand – 246276<br>
 Affiliated to UBTER, Roorkee · Approved by AICTE, New Delhi</p>
 <p>☎ <a href="tel:+911348213090">01348-213090</a><br>✉ <a href="mailto:principalbironkhal@gmail.com">principalbironkhal@gmail.com</a></p></div>
@@ -715,7 +719,7 @@ document.getElementById("yr").textContent=new Date().getFullYear();
   "Notice":"सूचना",
   "JEEP 2026 — brochure, counselling schedule and online registration details are available in the News & Notices section below and on the UBTER portal. · चुनाव का पर्व, हम सब का गर्व — Vote करेगा उत्तराखंड 2027":"JEEP 2026 — विवरण पुस्तिका, काउंसलिंग कार्यक्रम और ऑनलाइन पंजीकरण की जानकारी नीचे समाचार व सूचनाएँ खंड में तथा UBTER पोर्टल पर उपलब्ध है। · चुनाव का पर्व, हम सब का गर्व — Vote करेगा उत्तराखंड 2027",
   "Diploma Engineering · Pauri Garhwal":"डिप्लोमा इंजीनियरिंग · पौड़ी गढ़वाल",
-  "Building engineers for the hills of Uttarakhand":"उत्तराखंड की पहाड़ियों के लिए इंजीनियर तैयार करना",
+  "Building Future Engineers":"भविष्य के इंजीनियर बना रहे हैं",
   "Three-year diploma programmes in Civil Engineering and Computer Science Engineering, affiliated to UBTER Roorkee and approved by AICTE — in the heart of the Garhwal Himalayas.":"सिविल इंजीनियरिंग और कंप्यूटर साइंस इंजीनियरिंग में तीन वर्षीय डिप्लोमा कार्यक्रम, UBTER रुड़की से संबद्ध और AICTE द्वारा अनुमोदित — गढ़वाल हिमालय के हृदय में।",
   "Admission through JEEP":"JEEP द्वारा प्रवेश","Explore Courses":"पाठ्यक्रम देखें","Course Details":"पाठ्यक्रम विवरण",
   "3 Years":"3 वर्ष","Total Diploma Seats":"कुल डिप्लोमा सीटें","Engineering Branches":"इंजीनियरिंग शाखाएँ",
@@ -799,7 +803,7 @@ document.getElementById("yr").textContent=new Date().getFullYear();
   "No student document matches your search. Clear the search to see all documents.":"आपकी खोज से कोई छात्र दस्तावेज़ मेल नहीं खाता। सभी दस्तावेज़ देखने के लिए खोज साफ़ करें।"
   };
   function norm(s){return s.replace(/\u00a0/g," ").replace(/\s+/g," ").trim();}
-  var SEL="#menuBtn,#navLinks button,.crumb button,footer button[data-go],.utility .util-text,.utility .util-helpline,.ticker b,.ticker-track span,.hero .kicker,.hero h2,.hero .inner p,.stat b,.stat span,h2.sec,.pagehead h2,.pagehead p,.card:not(.person) h3,.gal .tile h3,.card .tag,.btn,footer h4,footer .cols a,caption,th,label.flabel,#qual option,figcaption,.person .role,.person .org,.badge,.affil,.doclist a,td a,.pill,#docNone";
+  var SEL="#menuBtn,#navLinks button,.crumb button,footer button[data-go],.utility .util-text,.utility .util-helpline,.ticker b,.ticker-track span,.hero .kicker,.hero h2,.hero .inner p,.stat b,.stat span,h2.sec,.pagehead h2,.pagehead p,.card:not(.person) h3,.gal .tile h3,.card .tag,.btn,footer h4,footer .cols a,caption,th,label.flabel,#qual option,figcaption,.person .role,.person .org,.badge,.affil,.motto,.doclist a,td a,.pill,#docNone";
   var items=[];
   document.querySelectorAll(SEL).forEach(function(el){
     if(el.children.length) return;
